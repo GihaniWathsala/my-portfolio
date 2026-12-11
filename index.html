@@ -82,9 +82,7 @@
           <div class="hero-actions">
             <a
               class="button button-primary"
-              href="https://github.com/GihaniWathsala"
-              target="_blank"
-              rel="noreferrer"
+              href="#projects"
             >
               View My Projects <span aria-hidden="true">↗</span>
             </a>
@@ -523,180 +521,139 @@
             </p>
           </header>
 
-          <div class="projects-grid">
-            <article
-              class="project-card project-card-academix"
-              aria-labelledby="academix-title"
-            >
-              <figure class="project-preview">
-                <img
-                  src="assets/images/projects/Academix.png"
-                  alt="AcademiX project landing page"
-                  loading="lazy"
-                />
-                <figcaption class="project-preview-label">
-                  PROJECT SCREENSHOT
-                </figcaption>
-              </figure>
-              <div class="project-card-content">
-                <div class="project-meta">
-                  <span>UNIVERSITY GROUP PROJECT</span>
-                  <time datetime="2026">2026</time>
+          <div class="project-carousel" role="region" aria-roledescription="carousel" aria-label="Projects">
+            <button class="project-carousel-arrow project-previous" type="button" data-carousel-step="-1" aria-label="Previous project">
+              <span aria-hidden="true">‹</span>
+            </button>
+            <div class="project-carousel-stage">
+              <article class="project-card project-card-academix is-current" role="group" aria-roledescription="slide" aria-label="Project 1 of 3">
+                <div class="project-card-inner">
+                  <div class="project-face project-front">
+                    <figure class="project-preview">
+                      <img src="assets/images/projects/Academix.png" alt="AcademiX project landing page" loading="lazy" />
+                      <figcaption class="project-preview-label">PROJECT SCREENSHOT</figcaption>
+                    </figure>
+                    <div class="project-front-content">
+                      <div class="project-meta"><span>UNIVERSITY GROUP PROJECT</span><time datetime="2026">2026</time></div>
+                      <h3 id="academix-title">AcademiX</h3>
+                      <p class="project-subtitle">AI-Powered Personalized Learning &amp; Student Performance Management System</p>
+                      <button class="project-flip-button project-front-button" type="button" aria-expanded="false" aria-label="Show details for AcademiX">View details <span aria-hidden="true">↶</span></button>
+                    </div>
+                  </div>
+                  <div class="project-face project-back">
+                    <div class="project-back-content">
+                      <p class="project-back-label">Project details</p>
+                      <h3>AcademiX</h3>
+                      <p class="project-description">A web-based learning platform designed to support personalized education, lesson management, and student performance tracking.</p>
+                      <div class="project-contributions">
+                        <h4>My Contributions</h4>
+                        <ul>
+                          <li>Developed frontend interfaces for lesson management using React.</li>
+                          <li>Worked on backend functionality for lesson-related data.</li>
+                          <li>Contributed to the development of an academic learning platform.</li>
+                        </ul>
+                      </div>
+                      <h4 class="project-technologies-heading">Technologies</h4>
+                      <ul class="project-technologies" aria-label="Technologies"><li>MERN Stack</li><li>React</li><li>Tailwind CSS</li><li>Python</li><li>Flask</li></ul>
+                    </div>
+                    <div class="project-back-actions">
+                      <div class="project-links">
+                        <a class="project-link" href="https://github.com/TRDhananjaya/AcademiX" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                        <a class="project-link project-link-primary" href="https://academi-x-ten.vercel.app/" target="_blank" rel="noreferrer">Live Project <span aria-hidden="true">↗</span></a>
+                      </div>
+                      <button class="project-flip-button project-back-button" type="button" aria-label="Show AcademiX project image"><span aria-hidden="true">↶</span> Back to project</button>
+                    </div>
+                  </div>
                 </div>
-                <h3 id="academix-title">AcademiX</h3>
-                <p class="project-subtitle">
-                  AI-Powered Personalized Learning &amp; Student Performance
-                  Management System
-                </p>
-                <p class="project-description">
-                  A web-based learning platform designed to support
-                  personalized education, lesson management, and student
-                  performance tracking.
-                </p>
-                <div class="project-contributions">
-                  <h4>My Contributions</h4>
-                  <ul>
-                    <li>Developed frontend interfaces for lesson management using React.</li>
-                    <li>Worked on backend functionality for lesson-related data.</li>
-                    <li>Contributed to the development of an academic learning platform.</li>
-                  </ul>
-                </div>
-                <ul class="project-technologies" aria-label="Technologies">
-                  <li>MERN Stack</li>
-                  <li>React</li>
-                  <li>Tailwind CSS</li>
-                  <li>Python</li>
-                  <li>Flask</li>
-                </ul>
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://github.com/TRDhananjaya/AcademiX"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    GitHub <span aria-hidden="true">↗</span>
-                  </a>
-                  <a
-                    class="project-link project-link-primary"
-                    href="https://academi-x-ten.vercel.app/"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Live Project <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-              </div>
-            </article>
+              </article>
 
-            <article
-              class="project-card project-card-farmmaster"
-              aria-labelledby="farmmaster-title"
-            >
-              <figure class="project-preview project-preview-farmmaster">
-                <img
-                  src="assets/images/projects/Farm%20Master.png"
-                  alt="FarmMaster marketplace website featuring organic produce"
-                  loading="lazy"
-                />
-                <figcaption class="project-preview-label">
-                  PROJECT SCREENSHOT
-                </figcaption>
-              </figure>
-              <div class="project-card-content">
-                <div class="project-meta">
-                  <span>UNIVERSITY GROUP PROJECT</span>
-                  <time datetime="2025">2025</time>
+              <article class="project-card project-card-farmmaster is-next" role="group" aria-roledescription="slide" aria-label="Project 2 of 3" aria-hidden="true" inert>
+                <div class="project-card-inner">
+                  <div class="project-face project-front">
+                    <figure class="project-preview project-preview-farmmaster">
+                      <img src="assets/images/projects/Farm%20Master.png" alt="FarmMaster marketplace website featuring organic produce" loading="lazy" />
+                      <figcaption class="project-preview-label">PROJECT SCREENSHOT</figcaption>
+                    </figure>
+                    <div class="project-front-content">
+                      <div class="project-meta"><span>UNIVERSITY GROUP PROJECT</span><time datetime="2025">2025</time></div>
+                      <h3 id="farmmaster-title">FarmMaster</h3>
+                      <p class="project-subtitle">Organic Agricultural Marketplace</p>
+                      <button class="project-flip-button project-front-button" type="button" aria-expanded="false" aria-label="Show details for FarmMaster">View details <span aria-hidden="true">↶</span></button>
+                    </div>
+                  </div>
+                  <div class="project-face project-back">
+                    <div class="project-back-content">
+                      <p class="project-back-label">Project details</p>
+                      <h3>FarmMaster</h3>
+                      <p class="project-description">A web-based marketplace designed to connect agricultural product sellers and buyers.</p>
+                      <div class="project-contributions">
+                        <h4>My Contributions</h4>
+                        <ul>
+                          <li>Developed frontend marketplace features using React and Tailwind CSS.</li>
+                          <li>Worked on backend development using PHP.</li>
+                          <li>Contributed to API integration.</li>
+                          <li>Helped build features connecting sellers and buyers.</li>
+                        </ul>
+                      </div>
+                      <h4 class="project-technologies-heading">Technologies</h4>
+                      <ul class="project-technologies" aria-label="Technologies"><li>React</li><li>JavaScript</li><li>Tailwind CSS</li><li>PHP</li><li>MySQL</li></ul>
+                    </div>
+                    <div class="project-back-actions">
+                      <div class="project-links">
+                        <a class="project-link" href="https://github.com/NayanaJayawickrama/FARMMASTER" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                      </div>
+                      <button class="project-flip-button project-back-button" type="button" aria-label="Show FarmMaster project image"><span aria-hidden="true">↶</span> Back to project</button>
+                    </div>
+                  </div>
                 </div>
-                <h3 id="farmmaster-title">FarmMaster</h3>
-                <p class="project-subtitle">Organic Agricultural Marketplace</p>
-                <p class="project-description">
-                  A web-based marketplace designed to connect agricultural
-                  product sellers and buyers.
-                </p>
-                <div class="project-contributions">
-                  <h4>My Contributions</h4>
-                  <ul>
-                    <li>Developed frontend marketplace features using React and Tailwind CSS.</li>
-                    <li>Worked on backend development using PHP.</li>
-                    <li>Contributed to API integration.</li>
-                    <li>Helped build features connecting sellers and buyers.</li>
-                  </ul>
-                </div>
-                <ul class="project-technologies" aria-label="Technologies">
-                  <li>React</li>
-                  <li>JavaScript</li>
-                  <li>Tailwind CSS</li>
-                  <li>PHP</li>
-                  <li>MySQL</li>
-                </ul>
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://github.com/NayanaJayawickrama/FARMMASTER"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    GitHub <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-              </div>
-            </article>
+              </article>
 
-            <article
-              class="project-card project-card-canteen"
-              aria-labelledby="canteen-title"
-            >
-              <figure class="project-preview">
-                <img
-                  src="assets/images/projects/CMS2.png"
-                  alt="Canteen Management System command-line ordering screenshot"
-                  loading="lazy"
-                />
-                <figcaption class="project-preview-label">
-                  PROJECT SCREENSHOT
-                </figcaption>
-              </figure>
-              <div class="project-card-content">
-                <div class="project-meta">
-                  <span>UNIVERSITY GROUP PROJECT</span>
-                  <time datetime="2024">2024</time>
+              <article class="project-card project-card-canteen is-hidden" role="group" aria-roledescription="slide" aria-label="Project 3 of 3" aria-hidden="true" inert>
+                <div class="project-card-inner">
+                  <div class="project-face project-front">
+                    <figure class="project-preview">
+                      <img src="assets/images/projects/CMS2.png" alt="Canteen Management System command-line ordering screenshot" loading="lazy" />
+                      <figcaption class="project-preview-label">PROJECT SCREENSHOT</figcaption>
+                    </figure>
+                    <div class="project-front-content">
+                      <div class="project-meta"><span>UNIVERSITY GROUP PROJECT</span><time datetime="2024">2024</time></div>
+                      <h3 id="canteen-title">Canteen Management System</h3>
+                      <p class="project-subtitle">Console-Based Canteen Management System</p>
+                      <button class="project-flip-button project-front-button" type="button" aria-expanded="false" aria-label="Show details for Canteen Management System">View details <span aria-hidden="true">↶</span></button>
+                    </div>
+                  </div>
+                  <div class="project-face project-back">
+                    <div class="project-back-content">
+                      <p class="project-back-label">Project details</p>
+                      <h3>Canteen Management System</h3>
+                      <p class="project-description">A C-based application developed to manage food ordering and customer order information.</p>
+                      <div class="project-contributions">
+                        <h4>My Contributions</h4>
+                        <ul>
+                          <li>Implemented food ordering and order confirmation.</li>
+                          <li>Developed order cancellation and retrieval functionalities.</li>
+                          <li>Used structures, arrays, functions, loops, and conditional statements.</li>
+                          <li>Applied file handling to store and retrieve customer and order information.</li>
+                        </ul>
+                      </div>
+                      <h4 class="project-technologies-heading">Technologies</h4>
+                      <ul class="project-technologies" aria-label="Technologies"><li>C Programming</li><li>Data Structures</li><li>File Handling</li></ul>
+                    </div>
+                    <div class="project-back-actions">
+                      <div class="project-links">
+                        <a class="project-link" href="https://github.com/GihaniWathsala/Canteen-Management-System" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                      </div>
+                      <button class="project-flip-button project-back-button" type="button" aria-label="Show Canteen Management System project image"><span aria-hidden="true">↶</span> Back to project</button>
+                    </div>
+                  </div>
                 </div>
-                <h3 id="canteen-title">Canteen Management System</h3>
-                <p class="project-subtitle">
-                  Console-Based Canteen Management System
-                </p>
-                <p class="project-description">
-                  A C-based application developed to manage food ordering and
-                  customer order information.
-                </p>
-                <div class="project-contributions">
-                  <h4>My Contributions</h4>
-                  <ul>
-                    <li>Implemented food ordering and order confirmation.</li>
-                    <li>Developed order cancellation and retrieval functionalities.</li>
-                    <li>Used structures, arrays, functions, loops, and conditional statements.</li>
-                    <li>Applied file handling to store and retrieve customer and order information.</li>
-                  </ul>
-                </div>
-                <ul class="project-technologies" aria-label="Technologies">
-                  <li>C Programming</li>
-                  <li>Data Structures</li>
-                  <li>File Handling</li>
-                </ul>
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://github.com/GihaniWathsala/Canteen-Management-System"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    GitHub <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-              </div>
-            </article>
+              </article>
+            </div>
+            <button class="project-carousel-arrow project-next" type="button" data-carousel-step="1" aria-label="Next project">
+              <span aria-hidden="true">›</span>
+            </button>
           </div>
+          <p class="project-carousel-status" aria-live="polite">01 / 03</p>
         </div>
       </section>
 

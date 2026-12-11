@@ -42,39 +42,43 @@ window.addEventListener("resize", () => {
   setMenuOpen(isOpen && window.innerWidth <= 660);
 });
 
-const certificateCarousel = document.querySelector(".certificate-carousel");
+function initializeCarousel({
+  carouselSelector,
+  cardSelector,
+  statusSelector,
+  frontButtonSelector,
+  backButtonSelector,
+  slideName,
+}) {
+  const carousel = document.querySelector(carouselSelector);
 
-if (certificateCarousel) {
-  const certificateCards = Array.from(
-    certificateCarousel.querySelectorAll(".certificate-card"),
-  );
-  const carouselStatus = document.querySelector(".certificate-carousel-status");
-  const carouselControls = certificateCarousel.querySelectorAll(
-    "[data-carousel-step]",
-  );
-  let activeCertificate = Math.max(
+  if (!carousel) {
+    return;
+  }
+
+  const cards = Array.from(carousel.querySelectorAll(cardSelector));
+  const status = document.querySelector(statusSelector);
+  const controls = carousel.querySelectorAll("[data-carousel-step]");
+  let activeIndex = Math.max(
     0,
-    certificateCards.findIndex((card) => card.classList.contains("is-current")),
+    cards.findIndex((card) => card.classList.contains("is-current")),
   );
 
-  function updateCertificateCarousel() {
-    const previousCertificate =
-      (activeCertificate - 1 + certificateCards.length) %
-      certificateCards.length;
-    const nextCertificate =
-      (activeCertificate + 1) % certificateCards.length;
-    const activeCard = certificateCards[activeCertificate];
-    const focusedCard = certificateCards.find((card) =>
+  function updateCarousel() {
+    const previousIndex = (activeIndex - 1 + cards.length) % cards.length;
+    const nextIndex = (activeIndex + 1) % cards.length;
+    const activeCard = cards[activeIndex];
+    const focusedCard = cards.find((card) =>
       card.contains(document.activeElement),
     );
 
     if (focusedCard && focusedCard !== activeCard) {
       activeCard.inert = false;
       activeCard.setAttribute("aria-hidden", "false");
-      activeCard.querySelector(".certificate-front-button").focus();
+      activeCard.querySelector(frontButtonSelector).focus();
     }
 
-    certificateCards.forEach((card, index) => {
+    cards.forEach((card, index) => {
       card.classList.remove(
         "is-current",
         "is-prev",
@@ -83,42 +87,44 @@ if (certificateCarousel) {
         "is-flipped",
       );
 
-      if (index === activeCertificate) {
+      if (index === activeIndex) {
         card.classList.add("is-current");
-      } else if (index === previousCertificate) {
+      } else if (index === previousIndex) {
         card.classList.add("is-prev");
-      } else if (index === nextCertificate) {
+      } else if (index === nextIndex) {
         card.classList.add("is-next");
       } else {
         card.classList.add("is-hidden");
       }
 
-      const isInactive = index !== activeCertificate;
+      const isInactive = index !== activeIndex;
       card.inert = isInactive;
       card.setAttribute("aria-hidden", String(isInactive));
+      card.setAttribute(
+        "aria-label",
+        `${slideName} ${index + 1} of ${cards.length}`,
+      );
       card
-        .querySelector(".certificate-front-button")
+        .querySelector(frontButtonSelector)
         .setAttribute("aria-expanded", "false");
     });
 
-    carouselStatus.textContent =
-      `${String(activeCertificate + 1).padStart(2, "0")} / ` +
-      `${String(certificateCards.length).padStart(2, "0")}`;
+    status.textContent =
+      `${String(activeIndex + 1).padStart(2, "0")} / ` +
+      `${String(cards.length).padStart(2, "0")}`;
   }
 
-  carouselControls.forEach((control) => {
+  controls.forEach((control) => {
     control.addEventListener("click", () => {
       const step = Number(control.dataset.carouselStep);
-      activeCertificate =
-        (activeCertificate + step + certificateCards.length) %
-        certificateCards.length;
-      updateCertificateCarousel();
+      activeIndex = (activeIndex + step + cards.length) % cards.length;
+      updateCarousel();
     });
   });
 
-  certificateCards.forEach((card) => {
-    const frontButton = card.querySelector(".certificate-front-button");
-    const backButton = card.querySelector(".certificate-back-button");
+  cards.forEach((card) => {
+    const frontButton = card.querySelector(frontButtonSelector);
+    const backButton = card.querySelector(backButtonSelector);
 
     function setFlipped(isFlipped, moveFocus = false) {
       card.classList.toggle("is-flipped", isFlipped);
@@ -141,8 +147,26 @@ if (certificateCarousel) {
     backButton.addEventListener("click", () => setFlipped(false, true));
   });
 
-  updateCertificateCarousel();
+  updateCarousel();
 }
+
+initializeCarousel({
+  carouselSelector: ".certificate-carousel",
+  cardSelector: ".certificate-card",
+  statusSelector: ".certificate-carousel-status",
+  frontButtonSelector: ".certificate-front-button",
+  backButtonSelector: ".certificate-back-button",
+  slideName: "Certificate",
+});
+
+initializeCarousel({
+  carouselSelector: ".project-carousel",
+  cardSelector: ".project-card",
+  statusSelector: ".project-carousel-status",
+  frontButtonSelector: ".project-front-button",
+  backButtonSelector: ".project-back-button",
+  slideName: "Project",
+});
 
 const contactForm = document.querySelector("#contact-form");
 
