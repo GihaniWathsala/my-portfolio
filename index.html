@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Gihani Wathsala is an aspiring software engineer focused on full-stack development and thoughtful digital experiences."
+    />
+    <meta name="theme-color" content="#09070e" />
+    <title>Gihani Wathsala | Aspiring Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation page-width" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Gihani Wathsala home">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/images/gihani-logo.jpeg" alt="" />
+          </span>
+          <span class="brand-name">Gihani Wathsala</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-controls="primary-menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="navigation-menu" id="primary-menu">
+          <a class="navigation-link is-active" href="#home">Home</a>
+          <a class="navigation-link" href="#about">About</a>
+          <a class="navigation-link" href="#skills">Skills</a>
+          <a class="navigation-link" href="#experience">Experience</a>
+          <a class="navigation-link" href="#projects">Projects</a>
+          <a class="navigation-link" href="#certifications">Certifications</a>
+          <a class="navigation-link" href="#contact">Contact</a>
+          <a class="navigation-cta" href="mailto:gihaniwathsala61@gmail.com">
+            Let’s connect <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero page-width" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="hero-greeting">Hi, I’m Gihani Wathsala.</p>
+          <h1 id="hero-title">
+            Aspiring <span>Software Engineer</span>
+          </h1>
+          <p class="hero-statement">
+            Building meaningful digital experiences through code.
+          </p>
+          <p class="hero-description">
+            I’m a Computer Science and Technology undergraduate passionate
+            about full-stack development, software engineering, and emerging
+            technologies. I enjoy creating reliable, user-focused applications
+            and exploring innovative solutions to real-world problems.
+          </p>
+
+          <div class="tech-stack" aria-label="Technical skills">
+            <span>Java</span>
+            <span>Python</span>
+            <span>React.js</span>
+            <span>Spring Boot</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="hero-actions">
+            <a
+              class="button button-primary"
+              href="https://github.com/GihaniWathsala"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View My Projects <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              class="button button-secondary"
+              href="mailto:gihaniwathsala61@gmail.com"
+            >
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-footer" role="group" aria-label="Contact and social links">
+            <a
+              class="hero-footer-link"
+              href="https://github.com/GihaniWathsala"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub profile"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.23-3.23-.13-.3-.54-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.62-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              class="hero-footer-link"
+              href="https://www.linkedin.com/in/gihani-wathsala"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn profile"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.36 4.26 5.42v6.32ZM5.36 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.14 20.45H3.58V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.22 0Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              class="hero-footer-link"
+              href="mailto:gihaniwathsala61@gmail.com"
+              aria-label="Email Gihani Wathsala"
+            >
+              <svg class="email-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m4 7 8 6 8-6" />
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portrait and academic highlights">
+          <div class="visual-orbit orbit-one" aria-hidden="true"></div>
+          <div class="visual-orbit orbit-two" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <img
+              class="portrait"
+              src="assets/images/My%20Profile%20image/myprofile.jpg"
+              alt="Gihani Wathsala on the university campus"
+              fetchpriority="high"
+            />
+          </div>
+      
+          <div class="floating-card focus-card">
+            <span class="focus-icon" aria-hidden="true">&lt;/&gt;</span>
+            <span class="card-copy">
+              <strong>Availability</strong>
+              <span>Open to Software Engineering Internship Opportunities</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-container page-width">
+          <div class="about-layout">
+            <figure class="about-photo-frame">
+              <img
+                class="about-photo"
+                src="assets/images/My%20Profile%20image/myprofile.jpg"
+                alt="Gihani Wathsala on the university campus"
+                loading="lazy"
+              />
+            </figure>
+
+            <div class="about-intro">
+              <h2 id="about-title">
+                A little about <span>my journey.</span>
+              </h2>
+              <div class="about-copy">
+                <p>
+                  I'm Gihani Wathsala, a Computer Science and Technology
+                  undergraduate at Uva Wellassa University of Sri Lanka, with a
+                  strong passion for software engineering and full-stack
+                  development.
+                </p>
+                <p>
+                  I enjoy designing and developing web applications, exploring
+                  new technologies, and solving real-world problems through
+                  innovative software solutions. My technical experience
+                  includes working with Java, Python, JavaScript, React.js,
+                  Spring Boot, PHP, and various database technologies.
+                </p>
+                <p>
+                  Currently, I'm gaining practical industry experience as a
+                  Trainee Full-Stack Developer at CSI DevTeam, where I work with
+                  React.js, Spring Boot, and PostgreSQL while strengthening my
+                  knowledge of REST APIs, MVC architecture, database management,
+                  and software quality assurance.
+                </p>
+                <p>
+                  Beyond software development, I'm also interested in Artificial
+                  Intelligence, Machine Learning, and Deep Learning. Through my
+                  academic and research projects, I have explored how technology
+                  can be applied to solve practical challenges.
+                </p>
+                <p>
+                  I'm continuously learning, improving my technical abilities,
+                  and looking forward to contributing to impactful software
+                  development projects as a Software Engineer.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-highlights" aria-label="Education and career highlights">
+            <article class="highlight-card">
+              <strong class="highlight-value">3.85</strong>
+              <h3>CGPA</h3>
+              <p>Out of 4.00</p>
+            </article>
+            <article class="highlight-card">
+              <strong class="highlight-value">BSc (Hons)</strong>
+              <h3>Computer Science &amp; Technology</h3>
+              <p>Uva Wellassa University</p>
+            </article>
+            <article class="highlight-card">
+              <strong class="highlight-value">2026</strong>
+              <h3>Trainee Full-Stack Developer</h3>
+              <p>CSI DevTeam</p>
+            </article>
+            <article class="highlight-card">
+              <strong class="highlight-value">Dean's List</strong>
+              <h3>Academic Achievement</h3>
+              <p>Academic Excellence</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="skills-container page-width">
+          <header class="skills-heading">
+
+            <h2 id="skills-title">My Skills <span>&amp; Expertise</span></h2>
+            <h3>Technologies I Work With</h3>
+            <p class="skills-description">
+              A collection of technologies, tools, and skills I use to build
+              applications, solve problems, and continuously grow as a
+              developer.
+            </p>
+          </header>
+
+          <div class="skills-tech-section">
+            <div class="skills-section-heading">
+              <h3>Technical Skills</h3>
+            </div>
+
+            <div class="skill-category-grid">
+              <article
+                class="skill-category"
+                aria-labelledby="programming-title"
+              >
+                <h4 id="programming-title">Programming Languages</h4>
+                <ul class="skill-tags" aria-label="Programming languages">
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/java.svg"
+                      alt=""
+                    />
+                    Java
+                  </li>
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/python.svg"
+                      alt=""
+                    />
+                    Python
+                  </li>
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/javascript.svg"
+                      alt=""
+                    />
+                    JavaScript
+                  </li>
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/c.svg"
+                      alt=""
+                    />
+                    C
+                  </li>
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/php.svg"
+                      alt=""
+                    />
+                    PHP
+                  </li>
+                </ul>
+              </article>
+
+              <article
+                class="skill-category skill-category-frontend"
+                aria-labelledby="frontend-title"
+              >
+                <h4 id="frontend-title">Frontend Development</h4>
+                <ul class="skill-tags" aria-label="Frontend technologies">
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/react.svg"
+                      alt=""
+                    />
+                    React.js
+                  </li>
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/tailwindcss.svg"
+                      alt=""
+                    />
+                    Tailwind CSS
+                  </li>
+                </ul>
+              </article>
+
+              <article
+                class="skill-category skill-category-backend"
+                aria-labelledby="backend-title"
+              >
+                <h4 id="backend-title">Backend Development</h4>
+                <ul class="skill-tags" aria-label="Backend technologies">
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/spring.svg"
+                      alt=""
+                    />
+                    Spring Boot
+                  </li>
+                </ul>
+              </article>
+
+              <article
+                class="skill-category skill-category-database"
+                aria-labelledby="database-title"
+              >
+                <h4 id="database-title">Database Management</h4>
+                <ul class="skill-tags" aria-label="Database technologies">
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/mongodb.svg"
+                      alt=""
+                    />
+                    MongoDB
+                  </li>
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/mysql.svg"
+                      alt=""
+                    />
+                    MySQL
+                  </li>
+                  <li>
+                    <img
+                      class="skill-logo"
+                      src="assets/images/skills/postgresql.svg"
+                      alt=""
+                    />
+                    PostgreSQL
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="professional-skills">
+            <div class="professional-skills-heading">
+              <div class="skills-section-heading">
+                <h3>Professional &amp; Soft Skills</h3>
+              </div>
+            </div>
+            <ul class="professional-skill-list">
+              <li>Problem-Solving</li>
+              <li>Critical Thinking</li>
+              <li>Teamwork &amp; Collaboration</li>
+              <li>Time Management</li>
+              <li>Adaptability</li>
+              <li>Communication</li>
+              <li>Self-Learning</li>
+              <li>Attention to Detail</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="experience-section"
+        id="experience"
+        aria-labelledby="experience-title"
+      >
+        <div class="experience-container page-width">
+          <header class="experience-heading">
+            <p class="experience-eyebrow">PROFESSIONAL JOURNEY</p>
+            <h2 id="experience-title">Experience</h2>
+            <p class="experience-description">
+              Growing through hands-on software development and educational
+              content creation.
+            </p>
+          </header>
+
+          <div class="experience-timeline">
+            <article
+              class="experience-item experience-item-current"
+              aria-labelledby="csi-role-title"
+            >
+              <span class="experience-marker" aria-hidden="true">
+                <span></span>
+              </span>
+              <div class="experience-card">
+                <div class="experience-card-heading">
+                  <div>
+                    <p class="experience-type">SOFTWARE DEVELOPMENT</p>
+                    <h3 id="csi-role-title">Trainee Full-Stack Developer</h3>
+                    <a
+                      class="experience-company"
+                      href="https://csi-dev.uwu.ac.lk/"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      CSI DevTeam <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                  <span class="experience-status">
+                    <span aria-hidden="true"></span>
+                    Current
+                  </span>
+                </div>
+
+                <p class="experience-meta">
+                  <span><time datetime="2026-06">June 2026</time> – Present</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Badulla, Sri Lanka</span>
+                </p>
+
+                <ul class="experience-responsibilities">
+                  <li>Working with React.js, Spring Boot and PostgreSQL.</li>
+                  <li>Learning REST APIs and MVC architecture.</li>
+                  <li>Gaining experience in database management and Software QA.</li>
+                  <li>Improving debugging and software testing skills.</li>
+                </ul>
+
+                <ul class="experience-technologies" aria-label="Technologies">
+                  <li>React.js</li>
+                  <li>Spring Boot</li>
+                  <li>PostgreSQL</li>
+                </ul>
+              </div>
+            </article>
+
+            <article
+              class="experience-item experience-item-content"
+              aria-labelledby="past-papers-role-title"
+            >
+              <span class="experience-marker" aria-hidden="true">
+                <span></span>
+              </span>
+              <div class="experience-card">
+                <div class="experience-card-heading">
+                  <div>
+                    <p class="experience-type">EDUCATIONAL CONTENT</p>
+                    <h3 id="past-papers-role-title">Article Creator (Part-Time)</h3>
+                    <a
+                      class="experience-company"
+                      href="https://pastpapers.wiki/author/gihawawiki2025/"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Past Papers Wiki <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                  <span class="experience-status">
+                    <span aria-hidden="true"></span>
+                    Current
+                  </span>
+                </div>
+
+                <p class="experience-meta">
+                  <span><time datetime="2025-09">September 2025</time> – Present</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Remote</span>
+                </p>
+
+                <ul class="experience-responsibilities">
+                  <li>Creating educational articles for an online learning platform.</li>
+                  <li>Preparing clear and informative learning content.</li>
+                  <li>Contributing to educational resource publication.</li>
+                  <li>Managing content creation alongside university studies.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="projects-section"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="projects-container page-width">
+          <header class="projects-heading">
+            <h2 id="projects-title">My Projects</h2>
+            <h3>Things I've Built</h3>
+            <p>
+              Here are some of the academic and practical projects I've worked
+              on, showcasing my skills in software development, web
+              technologies, and problem-solving.
+            </p>
+          </header>
+
+          <div class="projects-grid">
+            <article
+              class="project-card project-card-academix"
+              aria-labelledby="academix-title"
+            >
+              <figure class="project-preview">
+                <img
+                  src="assets/images/projects/Academix.png"
+                  alt="AcademiX project landing page"
+                  loading="lazy"
+                />
+                <figcaption class="project-preview-label">
+                  PROJECT SCREENSHOT
+                </figcaption>
+              </figure>
+              <div class="project-card-content">
+                <div class="project-meta">
+                  <span>UNIVERSITY GROUP PROJECT</span>
+                  <time datetime="2026">2026</time>
+                </div>
+                <h3 id="academix-title">AcademiX</h3>
+                <p class="project-subtitle">
+                  AI-Powered Personalized Learning &amp; Student Performance
+                  Management System
+                </p>
+                <p class="project-description">
+                  A web-based learning platform designed to support
+                  personalized education, lesson management, and student
+                  performance tracking.
+                </p>
+                <div class="project-contributions">
+                  <h4>My Contributions</h4>
+                  <ul>
+                    <li>Developed frontend interfaces for lesson management using React.</li>
+                    <li>Worked on backend functionality for lesson-related data.</li>
+                    <li>Contributed to the development of an academic learning platform.</li>
+                  </ul>
+                </div>
+                <ul class="project-technologies" aria-label="Technologies">
+                  <li>MERN Stack</li>
+                  <li>React</li>
+                  <li>Tailwind CSS</li>
+                  <li>Python</li>
+                  <li>Flask</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    class="project-link"
+                    href="https://github.com/TRDhananjaya/AcademiX"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    GitHub <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="project-link project-link-primary"
+                    href="https://academi-x-ten.vercel.app/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live Project <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card project-card-farmmaster"
+              aria-labelledby="farmmaster-title"
+            >
+              <figure class="project-preview project-preview-farmmaster">
+                <img
+                  src="assets/images/projects/Farm%20Master.png"
+                  alt="FarmMaster marketplace website featuring organic produce"
+                  loading="lazy"
+                />
+                <figcaption class="project-preview-label">
+                  PROJECT SCREENSHOT
+                </figcaption>
+              </figure>
+              <div class="project-card-content">
+                <div class="project-meta">
+                  <span>UNIVERSITY GROUP PROJECT</span>
+                  <time datetime="2025">2025</time>
+                </div>
+                <h3 id="farmmaster-title">FarmMaster</h3>
+                <p class="project-subtitle">Organic Agricultural Marketplace</p>
+                <p class="project-description">
+                  A web-based marketplace designed to connect agricultural
+                  product sellers and buyers.
+                </p>
+                <div class="project-contributions">
+                  <h4>My Contributions</h4>
+                  <ul>
+                    <li>Developed frontend marketplace features using React and Tailwind CSS.</li>
+                    <li>Worked on backend development using PHP.</li>
+                    <li>Contributed to API integration.</li>
+                    <li>Helped build features connecting sellers and buyers.</li>
+                  </ul>
+                </div>
+                <ul class="project-technologies" aria-label="Technologies">
+                  <li>React</li>
+                  <li>JavaScript</li>
+                  <li>Tailwind CSS</li>
+                  <li>PHP</li>
+                  <li>MySQL</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    class="project-link"
+                    href="https://github.com/NayanaJayawickrama/FARMMASTER"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    GitHub <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card project-card-canteen"
+              aria-labelledby="canteen-title"
+            >
+              <figure class="project-preview">
+                <img
+                  src="assets/images/projects/CMS2.png"
+                  alt="Canteen Management System command-line ordering screenshot"
+                  loading="lazy"
+                />
+                <figcaption class="project-preview-label">
+                  PROJECT SCREENSHOT
+                </figcaption>
+              </figure>
+              <div class="project-card-content">
+                <div class="project-meta">
+                  <span>UNIVERSITY GROUP PROJECT</span>
+                  <time datetime="2024">2024</time>
+                </div>
+                <h3 id="canteen-title">Canteen Management System</h3>
+                <p class="project-subtitle">
+                  Console-Based Canteen Management System
+                </p>
+                <p class="project-description">
+                  A C-based application developed to manage food ordering and
+                  customer order information.
+                </p>
+                <div class="project-contributions">
+                  <h4>My Contributions</h4>
+                  <ul>
+                    <li>Implemented food ordering and order confirmation.</li>
+                    <li>Developed order cancellation and retrieval functionalities.</li>
+                    <li>Used structures, arrays, functions, loops, and conditional statements.</li>
+                    <li>Applied file handling to store and retrieve customer and order information.</li>
+                  </ul>
+                </div>
+                <ul class="project-technologies" aria-label="Technologies">
+                  <li>C Programming</li>
+                  <li>Data Structures</li>
+                  <li>File Handling</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    class="project-link"
+                    href="https://github.com/GihaniWathsala/Canteen-Management-System"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    GitHub <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="certifications-section"
+        id="certifications"
+        aria-labelledby="certifications-title"
+      >
+        <div class="certifications-container page-width">
+          <header class="certifications-heading">
+            <h2 id="certifications-title">Certifications</h2>
+            <h3>My Learning Journey</h3>
+            <p>
+              Professional certifications that reflect my commitment to
+              continuous learning and technical development.
+            </p>
+          </header>
+
+          <div class="certificate-carousel" role="region" aria-roledescription="carousel" aria-label="Certificates">
+            <button class="certificate-carousel-arrow certificate-previous" type="button" data-carousel-step="-1" aria-label="Previous certificate">
+              <span aria-hidden="true">‹</span>
+            </button>
+            <div class="certificate-carousel-stage">
+              <article class="certificate-card is-current" role="group" aria-roledescription="slide" aria-label="Certificate 1 of 5">
+                <div class="certificate-card-inner">
+                  <div class="certificate-face certificate-front">
+                    <div class="certificate-image-frame">
+                      <img class="certificate-image" src="assets/images/certificates/AL_ML%20Engineer%20-%20Stage%201.jpg" alt="AI/ML Engineer - Stage 1 certificate issued by SLIIT" loading="lazy" />
+                    </div>
+                    <div class="certificate-front-content">
+                      <p class="certificate-front-label">Credential</p>
+                      <h3>AI/ML Engineer - Stage 1</h3>
+                      <p class="certificate-organization">SLIIT</p>
+                      <dl class="certificate-front-facts"><div><dt>Credential ID</dt><dd>ywffe06btz</dd></div></dl>
+                      <div class="certificate-front-actions">
+                        <a class="certificate-url-link" href="https://code.sliit.org/certificates/ywffe06btz" target="_blank" rel="noopener noreferrer">Credential URL <span aria-hidden="true">↗</span></a>
+                        <button class="certificate-flip-button certificate-front-button" type="button" aria-expanded="false" aria-label="Show details for AI/ML Engineer - Stage 1">View details <span aria-hidden="true">↶</span></button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="certificate-face certificate-back">
+                    <div class="certificate-back-content">
+                      <p class="certificate-back-label">Certificate details</p>
+                      <h3>AI/ML Engineer - Stage 1</h3>
+                      <p class="certificate-organization">SLIIT</p>
+                      <dl class="certificate-facts"><div><dt>Issue date</dt><dd><time datetime="2026-12-08">December 8, 2026</time></dd></div></dl>
+                      <p class="certificate-description">Successfully completed the AI/ML Engineer - Stage 1 programme conducted by the Centre for Open and Distance Education, Faculty of Computing, SLIIT. A valuable step in my learning journey in Artificial Intelligence and Machine Learning.</p>
+                      <h4>Skills</h4>
+                      <ul class="certificate-skills"><li>Artificial Intelligence (AI)</li><li>Machine Learning</li><li>Python</li></ul>
+                    </div>
+                    <button class="certificate-flip-button certificate-back-button" type="button" aria-label="Show certificate image"><span aria-hidden="true">↶</span> View certificate</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="certificate-card is-next" role="group" aria-roledescription="slide" aria-label="Certificate 2 of 5" aria-hidden="true" inert>
+                <div class="certificate-card-inner">
+                  <div class="certificate-face certificate-front">
+                    <div class="certificate-image-frame">
+                      <img class="certificate-image" src="assets/images/certificates/Python_for_Beginners_E-Certificate.jpg" alt="Python for Beginners certificate from the University of Moratuwa" loading="lazy" />
+                    </div>
+                    <div class="certificate-front-content">
+                      <p class="certificate-front-label">Credential</p>
+                      <h3>Python for Beginners</h3>
+                      <p class="certificate-organization">University of Moratuwa</p>
+                      <dl class="certificate-front-facts"><div><dt>Credential ID</dt><dd>ocrspWuyiS</dd></div></dl>
+                      <div class="certificate-front-actions">
+                        <a class="certificate-url-link" href="https://open.uom.lk/lms/mod/customcert/verify_certificate.php" target="_blank" rel="noopener noreferrer">Credential URL <span aria-hidden="true">↗</span></a>
+                        <button class="certificate-flip-button certificate-front-button" type="button" aria-expanded="false" aria-label="Show details for Python for Beginners">View details <span aria-hidden="true">↶</span></button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="certificate-face certificate-back">
+                    <div class="certificate-back-content">
+                      <p class="certificate-back-label">Certificate details</p>
+                      <h3>Python for Beginners</h3>
+                      <p class="certificate-organization">University of Moratuwa</p>
+                      <dl class="certificate-facts"><div><dt>Issue date</dt><dd><time datetime="2026-11-30">November 30, 2026</time></dd></div></dl>
+                      <p class="certificate-description">Successfully completed the Python for Beginners online learning programme offered by the Centre for Open &amp; Distance Learning (CODL), University of Moratuwa, Sri Lanka.</p>
+                      <p class="certificate-description">Gained practical knowledge of Python programming, programming fundamentals, problem-solving, and basic software development through lectures, quizzes, and hands-on exercises.</p>
+                      <h4>Skills</h4>
+                      <ul class="certificate-skills"><li>Python</li><li>Programming fundamentals</li><li>Problem solving</li><li>Software development</li></ul>
+                    </div>
+                    <button class="certificate-flip-button certificate-back-button" type="button" aria-label="Show certificate image"><span aria-hidden="true">↶</span> View certificate</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="certificate-card is-hidden" role="group" aria-roledescription="slide" aria-label="Certificate 3 of 5" aria-hidden="true" inert>
+                <div class="certificate-card-inner">
+                  <div class="certificate-face certificate-front">
+                    <div class="certificate-image-frame">
+                      <img class="certificate-image" src="assets/images/certificates/Introduction_to_Software_Quality_Assurance_E-Certificate.png" alt="Introduction to Software Quality Assurance certificate from the University of Moratuwa" loading="lazy" />
+                    </div>
+                    <div class="certificate-front-content">
+                      <p class="certificate-front-label">Credential</p>
+                      <h3>Introduction to Software Quality Assurance</h3>
+                      <p class="certificate-organization">University of Moratuwa</p>
+                      <dl class="certificate-front-facts"><div><dt>Credential ID</dt><dd>lwkHqjyIWA</dd></div></dl>
+                      <div class="certificate-front-actions">
+                        <a class="certificate-url-link" href="https://open.uom.lk/verify" target="_blank" rel="noopener noreferrer">Credential URL <span aria-hidden="true">↗</span></a>
+                        <button class="certificate-flip-button certificate-front-button" type="button" aria-expanded="false" aria-label="Show details for Introduction to Software Quality Assurance">View details <span aria-hidden="true">↶</span></button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="certificate-face certificate-back">
+                    <div class="certificate-back-content">
+                      <p class="certificate-back-label">Certificate details</p>
+                      <h3>Introduction to Software Quality Assurance</h3>
+                      <p class="certificate-organization">University of Moratuwa</p>
+                      <dl class="certificate-facts"><div><dt>Issue date</dt><dd>Date not shown on the certificate</dd></div></dl>
+                      <p class="certificate-description">Successfully completed the Introduction to Software Quality Assurance online learning programme offered by the University of Moratuwa.</p>
+                      <p class="certificate-description">This programme enhanced my understanding of software testing processes and quality assurance practices in software development.</p>
+                      <h4>Skills</h4>
+                      <ul class="certificate-skills"><li>Software Quality Assurance</li><li>Software testing</li><li>STLC</li><li>Defect management</li><li>Bug tracking</li><li>Manual testing</li></ul>
+                    </div>
+                    <button class="certificate-flip-button certificate-back-button" type="button" aria-label="Show certificate image"><span aria-hidden="true">↶</span> View certificate</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="certificate-card is-hidden" role="group" aria-roledescription="slide" aria-label="Certificate 4 of 5" aria-hidden="true" inert>
+                <div class="certificate-card-inner">
+                  <div class="certificate-face certificate-front">
+                    <div class="certificate-image-frame">
+                      <img class="certificate-image" src="assets/images/certificates/CertificateOfCompletion_Software%20Testing%20Foundations%20Test%20Techniques.jpg" alt="Software Testing Foundations: Test Techniques certificate from LinkedIn Learning" loading="lazy" />
+                    </div>
+                    <div class="certificate-front-content">
+                      <p class="certificate-front-label">Credential</p>
+                      <h3>Software Testing Foundations: Test Techniques</h3>
+                      <p class="certificate-organization">LinkedIn Learning</p>
+                      <dl class="certificate-front-facts"><div><dt>Credential ID</dt><dd>7d1fc2b97fb50cbc35fd6df22d2e447d5b080b5e0aaa744bc826bbe36fd71f59</dd></div></dl>
+                      <div class="certificate-front-actions">
+                        <a class="certificate-url-link" href="https://www.linkedin.com/learning/certificates/7d1fc2b97fb50cbc35fd6df22d2e447d5b080b5e0aaa744bc826bbe36fd71f59?trk=share_certificate" target="_blank" rel="noopener noreferrer">Credential URL <span aria-hidden="true">↗</span></a>
+                        <button class="certificate-flip-button certificate-front-button" type="button" aria-expanded="false" aria-label="Show details for Software Testing Foundations: Test Techniques">View details <span aria-hidden="true">↶</span></button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="certificate-face certificate-back">
+                    <div class="certificate-back-content">
+                      <p class="certificate-back-label">Certificate details</p>
+                      <h3>Software Testing Foundations: Test Techniques</h3>
+                      <p class="certificate-organization">LinkedIn Learning</p>
+                      <dl class="certificate-facts"><div><dt>Issue date</dt><dd><time datetime="2026-12-09">December 9, 2026</time></dd></div></dl>
+                      <p class="certificate-description">Successfully completed the Software Testing Foundations: Test Techniques course on LinkedIn Learning. Gained knowledge of black-box testing, white-box testing, experience-based testing, test planning, equivalence partitioning, and boundary value analysis.</p>
+                      <h4>Skills</h4>
+                      <ul class="certificate-skills"><li>Black-box testing</li><li>White-box testing</li><li>Experience-based testing</li><li>Test planning</li><li>Equivalence partitioning</li><li>Boundary value analysis</li></ul>
+                    </div>
+                    <button class="certificate-flip-button certificate-back-button" type="button" aria-label="Show certificate image"><span aria-hidden="true">↶</span> View certificate</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="certificate-card is-prev" role="group" aria-roledescription="slide" aria-label="Certificate 5 of 5" aria-hidden="true" inert>
+                <div class="certificate-card-inner">
+                  <div class="certificate-face certificate-front">
+                    <div class="certificate-image-frame">
+                      <img class="certificate-image" src="assets/images/certificates/CertificateOfCompletion_TestMu%20AI%20Test%20Automation%20Professional%20Certificate.jpg" alt="TestMu AI Test Automation Professional Certificate from LinkedIn Learning" loading="lazy" />
+                    </div>
+                    <div class="certificate-front-content">
+                      <p class="certificate-front-label">Credential</p>
+                      <h3>TestMu AI Test Automation Professional Certificate</h3>
+                      <p class="certificate-organization">LinkedIn Learning</p>
+                      <dl class="certificate-front-facts"><div><dt>Credential ID</dt><dd>bb4c07fc4bd2d0f07cbbfc8d0555aa35b12d13ce99a94a5c51d31ceddd30a056</dd></div></dl>
+                      <div class="certificate-front-actions">
+                        <a class="certificate-url-link" href="https://www.linkedin.com/learning/certificates/bb4c07fc4bd2d0f07cbbfc8d0555aa35b12d13ce99a94a5c51d31ceddd30a056?trk=share_certificate" target="_blank" rel="noopener noreferrer">Credential URL <span aria-hidden="true">↗</span></a>
+                        <button class="certificate-flip-button certificate-front-button" type="button" aria-expanded="false" aria-label="Show details for TestMu AI Test Automation Professional Certificate">View details <span aria-hidden="true">↶</span></button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="certificate-face certificate-back">
+                    <div class="certificate-back-content">
+                      <p class="certificate-back-label">Certificate details</p>
+                      <h3>TestMu AI Test Automation Professional Certificate</h3>
+                      <p class="certificate-organization">LinkedIn Learning</p>
+                      <dl class="certificate-facts"><div><dt>Issue date</dt><dd><time datetime="2026-12-09">December 9, 2026</time></dd></div></dl>
+                      <p class="certificate-description">Successfully completed the TestMu AI Test Automation Professional Certificate learning path on LinkedIn Learning. Gained knowledge of test automation fundamentals, automation best practices, and Selenium through practical learning.</p>
+                      <h4>Skills</h4>
+                      <ul class="certificate-skills"><li>Test automation</li><li>Automation best practices</li><li>Selenium</li></ul>
+                    </div>
+                    <button class="certificate-flip-button certificate-back-button" type="button" aria-label="Show certificate image"><span aria-hidden="true">↶</span> View certificate</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <button class="certificate-carousel-arrow certificate-next" type="button" data-carousel-step="1" aria-label="Next certificate">
+              <span aria-hidden="true">›</span>
+            </button>
+          </div>
+          <p class="certificate-carousel-status" aria-live="polite">01 / 05</p>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="page-width contact-container">
+          <header class="contact-heading">
+            <p class="contact-eyebrow">LET'S CONNECT</p>
+            <h2 id="contact-title">Get In <span>Touch</span></h2>
+            <h3>Let's Work Together</h3>
+            <p>
+              I'm always open to discussing new opportunities, software
+              development projects, and collaborations. Feel free to reach out!
+            </p>
+          </header>
+
+          <div class="contact-grid">
+            <section class="contact-information" aria-labelledby="contact-information-title">
+              <h3 id="contact-information-title">Let's start a conversation</h3>
+              <p class="contact-information-intro">
+                Choose the best way to get in touch. I look forward to hearing
+                from you.
+              </p>
+
+              <div class="contact-methods">
+                <a class="contact-method" href="mailto:gihaniwathsala61@gmail.com">
+                  <span class="contact-method-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="m4 7 8 6 8-6" />
+                    </svg>
+                  </span>
+                  <span class="contact-method-copy">
+                    <span class="contact-method-label">Email</span>
+                    <span class="contact-method-value">gihaniwathsala61@gmail.com</span>
+                  </span>
+                  <span class="contact-method-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="contact-method" href="tel:+94773922462">
+                  <span class="contact-method-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7a2 2 0 0 1 1.73 2.03Z" />
+                    </svg>
+                  </span>
+                  <span class="contact-method-copy">
+                    <span class="contact-method-label">Phone</span>
+                    <span class="contact-method-value">+94 77 392 2462</span>
+                  </span>
+                  <span class="contact-method-arrow" aria-hidden="true">↗</span>
+                </a>
+                <div class="contact-method">
+                  <span class="contact-method-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                      <circle cx="12" cy="10" r="2.5" />
+                    </svg>
+                  </span>
+                  <span class="contact-method-copy">
+                    <span class="contact-method-label">Location</span>
+                    <span class="contact-method-value">Badulla, Sri Lanka</span>
+                  </span>
+                </div>
+                <a
+                  class="contact-method"
+                  href="https://www.linkedin.com/in/gihani-wathsala"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-method-icon social-brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.36 4.26 5.42v6.32ZM5.36 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.14 20.45H3.58V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.22 0Z" />
+                    </svg>
+                  </span>
+                  <span class="contact-method-copy">
+                    <span class="contact-method-label">LinkedIn</span>
+                    <span class="contact-method-value">linkedin.com/in/gihani-wathsala</span>
+                  </span>
+                  <span class="contact-method-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a
+                  class="contact-method"
+                  href="https://github.com/GihaniWathsala"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-method-icon social-brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.23-3.23-.13-.3-.54-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.62-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z" />
+                    </svg>
+                  </span>
+                  <span class="contact-method-copy">
+                    <span class="contact-method-label">GitHub</span>
+                    <span class="contact-method-value">github.com/GihaniWathsala</span>
+                  </span>
+                  <span class="contact-method-arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </section>
+
+            <section class="contact-form-panel" aria-labelledby="contact-form-title">
+              <h3 id="contact-form-title">Send Me a Message</h3>
+              <p class="contact-form-intro">
+                Share a little about what you have in mind.
+              </p>
+
+              <form class="contact-form" id="contact-form">
+                <div class="contact-form-grid">
+                  <label class="contact-field">
+                    <span>Name <span class="required-mark" aria-hidden="true">*</span></span>
+                    <input type="text" name="name" autocomplete="name" placeholder="Your name" required />
+                  </label>
+                  <label class="contact-field">
+                    <span>Email <span class="required-mark" aria-hidden="true">*</span></span>
+                    <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+                  </label>
+                  <label class="contact-field contact-field-full">
+                    <span>Subject <span class="required-mark" aria-hidden="true">*</span></span>
+                    <input type="text" name="subject" placeholder="What would you like to discuss?" required />
+                  </label>
+                  <label class="contact-field contact-field-full">
+                    <span>Message <span class="required-mark" aria-hidden="true">*</span></span>
+                    <textarea name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                  </label>
+                </div>
+                <button class="button button-primary contact-submit" type="submit">
+                  Send via Email Client <span aria-hidden="true">↗</span>
+                </button>
+                <p class="contact-form-note">
+                  Direct Email Mode: Complete the fields above and select Send via Email Client to compose an email to gihaniwathsala61@gmail.com.
+                </p>
+                <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+              </form>
+            </section>
+          </div>
+
+          <aside class="contact-opportunity" aria-labelledby="contact-opportunity-title">
+            <div class="contact-opportunity-copy">
+              <p class="contact-panel-eyebrow">OPEN TO WHAT'S NEXT</p>
+              <h3 id="contact-opportunity-title">Have an opportunity in mind?</h3>
+              <p>
+                I'm currently open to Software Engineering Internship
+                opportunities and exciting collaborations.
+              </p>
+            </div>
+            <a class="contact-opportunity-link" href="#contact-form">
+              Open to Opportunities <span aria-hidden="true">↗</span>
+            </a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="page-width footer-content">
+          <div class="footer-brand-row">
+            <a class="footer-logo" href="#home" aria-label="Gihani Wathsala home">
+              <img src="assets/images/gihani-logo.jpeg" alt="Gihani Wathsala" loading="lazy" />
+            </a>
+            <div class="footer-identity">
+              <p class="footer-name">Gihani Wathsala<span>.</span></p>
+              <p class="footer-role">
+                Aspiring Software Engineer <span aria-hidden="true">·</span>
+                Building. Learning. Growing.
+              </p>
+            </div>
+          </div>
+          <nav class="footer-socials" aria-label="Social and contact links">
+            <a
+              class="footer-social-link"
+              href="https://www.linkedin.com/in/gihani-wathsala"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.36 4.26 5.42v6.32ZM5.36 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.14 20.45H3.58V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.22 0Z" />
+              </svg>
+            </a>
+            <a
+              class="footer-social-link"
+              href="https://github.com/GihaniWathsala"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.23-3.23-.13-.3-.54-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.62-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z" />
+              </svg>
+            </a>
+            <a
+              class="footer-social-link"
+              href="mailto:gihaniwathsala61@gmail.com"
+              aria-label="Email Gihani Wathsala"
+              title="Email"
+            >
+              <svg class="footer-email-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m4 7 8 6 8-6" />
+              </svg>
+            </a>
+          </nav>
+          <nav class="footer-navigation" aria-label="Footer navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <div class="footer-contact-summary">
+            <a class="footer-contact-item" href="mailto:gihaniwathsala61@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m4 7 8 6 8-6" />
+              </svg>
+              <span><small>Email</small><strong>gihaniwathsala61@gmail.com</strong></span>
+            </a>
+            <a class="footer-contact-item" href="tel:+94773922462">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7a2 2 0 0 1 1.73 2.03Z" />
+              </svg>
+              <span><small>Phone</small><strong>+94 77 392 2462</strong></span>
+            </a>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              <span><small>Location</small><strong>Badulla, Sri Lanka</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="page-width">
+          <p class="footer-copyright">© 2026 Gihani Wathsala. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
